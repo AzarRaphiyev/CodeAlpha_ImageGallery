@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsiv Şəkil Qalereyası</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="gallery-container">
+      <h1>Gallery</h1>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Natura</button>
+        <button class="filter-btn" data-filter="urban">Urban</button>
+        <button class="filter-btn" data-filter="abstract">Abstrakt</button>
+      </div>
+
+      <div class="main-image-area">
+        <div class="main-image-wrapper">
+          <img id="main-image" src="./images/abstract1.jpg" alt="Əsas Şəkil" />
+        </div>
+
+        <div class="navigation-pc">
+          <button id="prev-btn-pc" class="nav-btn">
+            <i class="fas fa-chevron-left"></i> 
+          </button>
+          <button id="next-btn-pc" class="nav-btn">
+             <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="thumbnail-area">
+        <div class="navigation-mobile">
+          <button id="prev-btn-mobile" class="nav-btn">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <button id="next-btn-mobile" class="nav-btn">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+
+        <div class="thumbnails"></div>
+      </div>
+    </div>
+
+    <div id="lightbox" class="lightbox">
+      <span class="close-btn">&times;</span>
+      <img class="lightbox-content" id="lightbox-img" />
+      <a class="lightbox-prev">&#10094;</a>
+      <a class="lightbox-next">&#10095;</a>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
